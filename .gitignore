@@ -1,0 +1,20 @@
+# Build & Packaging
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Backups & Local Runtime Data
+*.bak
+.temp_browser_profile/
+downloads/
+input.txt
+direct_links.txt
+.DS_Store
+Thumbs.db

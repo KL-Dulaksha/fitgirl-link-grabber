@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+tqdm
+colorama
+pyperclip
+primp
+nodriver
+customtkinter
+pyinstaller
+pillow
